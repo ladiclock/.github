@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="../logo/logo.svg" alt="Ladiclock Logo" width="140" />
+<picture>
+  <source srcset="https://raw.githubusercontent.com/ladiclock/.github/main/logo/logo.svg" type="image/svg+xml" />
+  <img src="https://raw.githubusercontent.com/ladiclock/.github/main/logo/logo.png" alt="Ladiclock Logo" width="140" />
+</picture>
 
 <h1 style="font-weight:900">LADICLOCK</h1>
 
