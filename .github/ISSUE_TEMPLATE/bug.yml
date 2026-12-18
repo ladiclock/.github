@@ -1,0 +1,121 @@
+name: Bug Report
+description: Report an issue or bug with the project
+title: "[Bug]: "
+labels: ["bug", "needs-triage"]
+
+body:
+    - type: checkboxes
+      id: checks
+      attributes:
+          label: Before submitting
+          options:
+              - label: I searched existing issues and discussions and didn't find a duplicate.
+                required: true
+
+    - type: textarea
+      id: description
+      validations:
+          required: true
+      attributes:
+          label: Issue Description
+          description: Please provide a clear and concise description of the issue.
+          placeholder: |
+              The application crashes when trying to upload a file.
+
+    - type: textarea
+      id: reproduction
+      validations:
+          required: true
+      attributes:
+          label: Steps to Reproduce
+          description: |
+              Please provide detailed steps to reproduce the issue:
+              1. Describe the first action.
+              2. Describe the second action.
+              3. Describe the subsequent actions that lead to the issue.
+          placeholder: |
+              1. Navigate to the upload page.
+              2. Select a file to upload.
+              3. Click the 'Upload' button.
+              4. The error occurs when the file fails to upload.
+
+    - type: textarea
+      id: code
+      validations:
+          required: false
+      attributes:
+          label: Minimal Reproduction
+          description: A small code snippet (or a link to a repository or playground) that triggers the problem.
+          render: javascript
+
+    - type: textarea
+      id: expected_behavior
+      validations:
+          required: true
+      attributes:
+          label: Expected Behavior
+          description: |
+              Describe what you expected to happen.
+              What should have occurred instead of the observed behavior?
+          placeholder: |
+              The file should upload successfully without any errors.
+
+    - type: textarea
+      id: actual_behavior
+      validations:
+          required: true
+      attributes:
+          label: Actual Behavior
+          description: |
+              Describe what actually happened. Include any differences from the expected behavior.
+          placeholder: |
+              The file upload fails with an error message saying 'File format not supported'.
+
+    - type: textarea
+      id: logs
+      validations:
+          required: false
+      attributes:
+          label: Logs
+          description: Paste any relevant error messages or console output. This will be formatted automatically, so no backticks are needed.
+          render: shell
+
+    - type: textarea
+      id: screenshots
+      validations:
+          required: false
+      attributes:
+          label: Screenshots
+          description: If applicable, drag and drop screenshots or recordings here to help illustrate the problem.
+
+    - type: textarea
+      id: environment
+      validations:
+          required: true
+      attributes:
+          label: Environment
+          description: |
+              Provide details about your environment:
+              - Operating System (e.g., Windows 10, macOS Monterey)
+              - Browser and Version (if applicable)
+              - Runtime and Version (e.g., Node.js 20.11.0, if applicable)
+              - Project/Package Version
+          placeholder: |
+              Operating System: macOS Monterey
+              Browser: Chrome 103.0.5060.53
+              Runtime: Node.js 20.11.0
+              Project/Package Version: 2.3.1
+
+    - type: textarea
+      id: additional_information
+      validations:
+          required: false
+      attributes:
+          label: Additional Information
+          description: |
+              Include any other relevant information. For example:
+              - Have you tried any troubleshooting steps? If so, describe them.
+              - Are there any related issues or PRs? If so, provide links.
+          placeholder: |
+              I have tried clearing the browser cache and updating to the latest version, but the issue persists.
+              Related issue: #123

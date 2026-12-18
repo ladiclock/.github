@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+    - name: Questions, Help, and Advice
+      url: https://github.com/orgs/ladiclock/discussions
+      about: For general support, please use our discussion board for questions, help, or advice.
+    - name: Support Options
+      url: https://github.com/ladiclock/.github/blob/main/SUPPORT.md
+      about: Learn how to get help, report problems, and contact the Ladiclock team.
